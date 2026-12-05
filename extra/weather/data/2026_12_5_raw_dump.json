@@ -1,0 +1,1144 @@
+{
+    "historic": {
+        "lat": 47.9961,
+        "lon": 7.8531,
+        "timezone": "Europe/Berlin",
+        "timezone_offset": 3600,
+        "data": [
+            {
+                "dt": 1796386449,
+                "sunrise": 1796367650,
+                "sunset": 1796398617,
+                "temp": 277.24,
+                "feels_like": 277.24,
+                "pressure": 1035,
+                "humidity": 90,
+                "dew_point": 275.75,
+                "uvi": 0.9,
+                "clouds": 5,
+                "visibility": 10000,
+                "wind_speed": 1.2,
+                "wind_deg": 329,
+                "wind_gust": 0.83,
+                "weather": [
+                    {
+                        "id": 800,
+                        "main": "Clear",
+                        "description": "clear sky",
+                        "icon": "01d"
+                    }
+                ]
+            }
+        ]
+    },
+    "forecast": {
+        "lat": 47.9961,
+        "lon": 7.8531,
+        "timezone": "Europe/Berlin",
+        "timezone_offset": 3600,
+        "hourly": [
+            {
+                "dt": 1796472000,
+                "temp": 275.2,
+                "feels_like": 273.73,
+                "pressure": 1034,
+                "humidity": 91,
+                "dew_point": 273.89,
+                "uvi": 0.89,
+                "clouds": 94,
+                "visibility": 8589,
+                "wind_speed": 1.5,
+                "wind_deg": 336,
+                "wind_gust": 4.4,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796475600,
+                "temp": 275.56,
+                "feels_like": 274.09,
+                "pressure": 1034,
+                "humidity": 90,
+                "dew_point": 274.09,
+                "uvi": 0.68,
+                "clouds": 92,
+                "visibility": 10000,
+                "wind_speed": 1.54,
+                "wind_deg": 344,
+                "wind_gust": 4.38,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796479200,
+                "temp": 276.03,
+                "feels_like": 274.74,
+                "pressure": 1034,
+                "humidity": 89,
+                "dew_point": 274.4,
+                "uvi": 0.37,
+                "clouds": 88,
+                "visibility": 10000,
+                "wind_speed": 1.46,
+                "wind_deg": 346,
+                "wind_gust": 3.87,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796482800,
+                "temp": 276.27,
+                "feels_like": 276.27,
+                "pressure": 1035,
+                "humidity": 89,
+                "dew_point": 274.64,
+                "uvi": 0.11,
+                "clouds": 74,
+                "visibility": 10000,
+                "wind_speed": 1.24,
+                "wind_deg": 342,
+                "wind_gust": 2.63,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796486400,
+                "temp": 275.92,
+                "feels_like": 275.92,
+                "pressure": 1035,
+                "humidity": 95,
+                "dew_point": 275.2,
+                "uvi": 0,
+                "clouds": 60,
+                "visibility": 10000,
+                "wind_speed": 0.94,
+                "wind_deg": 358,
+                "wind_gust": 1.82,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796490000,
+                "temp": 275.62,
+                "feels_like": 275.62,
+                "pressure": 1036,
+                "humidity": 96,
+                "dew_point": 272.52,
+                "uvi": 0,
+                "clouds": 40,
+                "visibility": 10000,
+                "wind_speed": 0.75,
+                "wind_deg": 1,
+                "wind_gust": 1.57,
+                "weather": [
+                    {
+                        "id": 802,
+                        "main": "Clouds",
+                        "description": "scattered clouds",
+                        "icon": "03n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796493600,
+                "temp": 275.17,
+                "feels_like": 275.17,
+                "pressure": 1036,
+                "humidity": 99,
+                "dew_point": 272.14,
+                "uvi": 0,
+                "clouds": 29,
+                "visibility": 10000,
+                "wind_speed": 0.21,
+                "wind_deg": 343,
+                "wind_gust": 0.78,
+                "weather": [
+                    {
+                        "id": 802,
+                        "main": "Clouds",
+                        "description": "scattered clouds",
+                        "icon": "03n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796497200,
+                "temp": 274.43,
+                "feels_like": 274.43,
+                "pressure": 1036,
+                "humidity": 99,
+                "dew_point": 271.95,
+                "uvi": 0,
+                "clouds": 24,
+                "visibility": 10000,
+                "wind_speed": 0.04,
+                "wind_deg": 333,
+                "wind_gust": 0.59,
+                "weather": [
+                    {
+                        "id": 801,
+                        "main": "Clouds",
+                        "description": "few clouds",
+                        "icon": "02n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796500800,
+                "temp": 273.93,
+                "feels_like": 273.93,
+                "pressure": 1036,
+                "humidity": 99,
+                "dew_point": 271.65,
+                "uvi": 0,
+                "clouds": 35,
+                "visibility": 10000,
+                "wind_speed": 0.17,
+                "wind_deg": 103,
+                "wind_gust": 0.65,
+                "weather": [
+                    {
+                        "id": 802,
+                        "main": "Clouds",
+                        "description": "scattered clouds",
+                        "icon": "03n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796504400,
+                "temp": 273.74,
+                "feels_like": 273.74,
+                "pressure": 1036,
+                "humidity": 99,
+                "dew_point": 271.39,
+                "uvi": 0,
+                "clouds": 35,
+                "visibility": 9463,
+                "wind_speed": 0.19,
+                "wind_deg": 90,
+                "wind_gust": 0.67,
+                "weather": [
+                    {
+                        "id": 802,
+                        "main": "Clouds",
+                        "description": "scattered clouds",
+                        "icon": "03n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796508000,
+                "temp": 274.42,
+                "feels_like": 274.42,
+                "pressure": 1036,
+                "humidity": 99,
+                "dew_point": 271.24,
+                "uvi": 0,
+                "clouds": 38,
+                "visibility": 7322,
+                "wind_speed": 0.17,
+                "wind_deg": 80,
+                "wind_gust": 0.64,
+                "weather": [
+                    {
+                        "id": 802,
+                        "main": "Clouds",
+                        "description": "scattered clouds",
+                        "icon": "03n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796511600,
+                "temp": 274.54,
+                "feels_like": 274.54,
+                "pressure": 1036,
+                "humidity": 99,
+                "dew_point": 271.15,
+                "uvi": 0,
+                "clouds": 45,
+                "visibility": 4343,
+                "wind_speed": 0.05,
+                "wind_deg": 323,
+                "wind_gust": 0.64,
+                "weather": [
+                    {
+                        "id": 802,
+                        "main": "Clouds",
+                        "description": "scattered clouds",
+                        "icon": "03n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796515200,
+                "temp": 274.27,
+                "feels_like": 274.27,
+                "pressure": 1037,
+                "humidity": 99,
+                "dew_point": 271.18,
+                "uvi": 0,
+                "clouds": 86,
+                "visibility": 1356,
+                "wind_speed": 0.03,
+                "wind_deg": 90,
+                "wind_gust": 0.62,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796518800,
+                "temp": 273.85,
+                "feels_like": 273.85,
+                "pressure": 1037,
+                "humidity": 99,
+                "dew_point": 271.21,
+                "uvi": 0,
+                "clouds": 87,
+                "visibility": 907,
+                "wind_speed": 0.03,
+                "wind_deg": 135,
+                "wind_gust": 0.7,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796522400,
+                "temp": 273.79,
+                "feels_like": 273.79,
+                "pressure": 1037,
+                "humidity": 99,
+                "dew_point": 271.04,
+                "uvi": 0,
+                "clouds": 89,
+                "visibility": 539,
+                "wind_speed": 0.33,
+                "wind_deg": 284,
+                "wind_gust": 1.25,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796526000,
+                "temp": 273.76,
+                "feels_like": 273.76,
+                "pressure": 1037,
+                "humidity": 99,
+                "dew_point": 270.8,
+                "uvi": 0,
+                "clouds": 91,
+                "visibility": 1321,
+                "wind_speed": 0.42,
+                "wind_deg": 280,
+                "wind_gust": 1.49,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796529600,
+                "temp": 273.79,
+                "feels_like": 273.79,
+                "pressure": 1037,
+                "humidity": 99,
+                "dew_point": 270.49,
+                "uvi": 0,
+                "clouds": 95,
+                "visibility": 2013,
+                "wind_speed": 0.49,
+                "wind_deg": 306,
+                "wind_gust": 1.69,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796533200,
+                "temp": 273.96,
+                "feels_like": 273.96,
+                "pressure": 1037,
+                "humidity": 98,
+                "dew_point": 270.17,
+                "uvi": 0,
+                "clouds": 95,
+                "visibility": 1910,
+                "wind_speed": 0.37,
+                "wind_deg": 304,
+                "wind_gust": 1.73,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796536800,
+                "temp": 274.31,
+                "feels_like": 274.31,
+                "pressure": 1038,
+                "humidity": 98,
+                "dew_point": 269.93,
+                "uvi": 0,
+                "clouds": 94,
+                "visibility": 1954,
+                "wind_speed": 0.55,
+                "wind_deg": 305,
+                "wind_gust": 2.01,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796540400,
+                "temp": 273.78,
+                "feels_like": 273.78,
+                "pressure": 1038,
+                "humidity": 97,
+                "dew_point": 269.71,
+                "uvi": 0,
+                "clouds": 95,
+                "visibility": 2410,
+                "wind_speed": 0.72,
+                "wind_deg": 322,
+                "wind_gust": 2.33,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796544000,
+                "temp": 274.1,
+                "feels_like": 274.1,
+                "pressure": 1039,
+                "humidity": 98,
+                "dew_point": 269.74,
+                "uvi": 0.11,
+                "clouds": 95,
+                "visibility": 1269,
+                "wind_speed": 0.89,
+                "wind_deg": 330,
+                "wind_gust": 2.94,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796547600,
+                "temp": 275.38,
+                "feels_like": 275.38,
+                "pressure": 1039,
+                "humidity": 98,
+                "dew_point": 270.41,
+                "uvi": 0.36,
+                "clouds": 94,
+                "visibility": 1382,
+                "wind_speed": 0.92,
+                "wind_deg": 311,
+                "wind_gust": 3.47,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796551200,
+                "temp": 276.67,
+                "feels_like": 276.67,
+                "pressure": 1039,
+                "humidity": 98,
+                "dew_point": 271.05,
+                "uvi": 0.65,
+                "clouds": 94,
+                "visibility": 1632,
+                "wind_speed": 1.26,
+                "wind_deg": 296,
+                "wind_gust": 4.07,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796554800,
+                "temp": 277.66,
+                "feels_like": 276.65,
+                "pressure": 1039,
+                "humidity": 98,
+                "dew_point": 271.14,
+                "uvi": 0.85,
+                "clouds": 97,
+                "visibility": 1128,
+                "wind_speed": 1.42,
+                "wind_deg": 301,
+                "wind_gust": 4.41,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796558400,
+                "temp": 277.42,
+                "feels_like": 277.42,
+                "pressure": 1039,
+                "humidity": 98,
+                "dew_point": 270.99,
+                "uvi": 0.85,
+                "clouds": 95,
+                "visibility": 10000,
+                "wind_speed": 1.04,
+                "wind_deg": 331,
+                "wind_gust": 3.92,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796562000,
+                "temp": 278.13,
+                "feels_like": 278.13,
+                "pressure": 1039,
+                "humidity": 97,
+                "dew_point": 270.86,
+                "uvi": 0.65,
+                "clouds": 84,
+                "visibility": 10000,
+                "wind_speed": 0.35,
+                "wind_deg": 350,
+                "wind_gust": 3.01,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796565600,
+                "temp": 277.47,
+                "feels_like": 277.47,
+                "pressure": 1038,
+                "humidity": 97,
+                "dew_point": 270.88,
+                "uvi": 0.36,
+                "clouds": 99,
+                "visibility": 10000,
+                "wind_speed": 0.2,
+                "wind_deg": 255,
+                "wind_gust": 2.4,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796569200,
+                "temp": 276.33,
+                "feels_like": 276.33,
+                "pressure": 1038,
+                "humidity": 98,
+                "dew_point": 270.89,
+                "uvi": 0.11,
+                "clouds": 81,
+                "visibility": 10000,
+                "wind_speed": 0.71,
+                "wind_deg": 315,
+                "wind_gust": 1.77,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796572800,
+                "temp": 275.19,
+                "feels_like": 275.19,
+                "pressure": 1039,
+                "humidity": 99,
+                "dew_point": 270.26,
+                "uvi": 0,
+                "clouds": 13,
+                "visibility": 4985,
+                "wind_speed": 0.21,
+                "wind_deg": 135,
+                "wind_gust": 0.82,
+                "weather": [
+                    {
+                        "id": 801,
+                        "main": "Clouds",
+                        "description": "few clouds",
+                        "icon": "02n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796576400,
+                "temp": 274.57,
+                "feels_like": 274.57,
+                "pressure": 1039,
+                "humidity": 98,
+                "dew_point": 270.16,
+                "uvi": 0,
+                "clouds": 16,
+                "visibility": 4879,
+                "wind_speed": 0.13,
+                "wind_deg": 119,
+                "wind_gust": 0.86,
+                "weather": [
+                    {
+                        "id": 801,
+                        "main": "Clouds",
+                        "description": "few clouds",
+                        "icon": "02n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796580000,
+                "temp": 274.55,
+                "feels_like": 274.55,
+                "pressure": 1039,
+                "humidity": 97,
+                "dew_point": 269.92,
+                "uvi": 0,
+                "clouds": 15,
+                "visibility": 7503,
+                "wind_speed": 0.07,
+                "wind_deg": 333,
+                "wind_gust": 0.89,
+                "weather": [
+                    {
+                        "id": 801,
+                        "main": "Clouds",
+                        "description": "few clouds",
+                        "icon": "02n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796583600,
+                "temp": 274.06,
+                "feels_like": 274.06,
+                "pressure": 1039,
+                "humidity": 97,
+                "dew_point": 269.75,
+                "uvi": 0,
+                "clouds": 13,
+                "visibility": 7535,
+                "wind_speed": 0.27,
+                "wind_deg": 297,
+                "wind_gust": 1.05,
+                "weather": [
+                    {
+                        "id": 801,
+                        "main": "Clouds",
+                        "description": "few clouds",
+                        "icon": "02n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796587200,
+                "temp": 273.53,
+                "feels_like": 273.53,
+                "pressure": 1040,
+                "humidity": 97,
+                "dew_point": 269.72,
+                "uvi": 0,
+                "clouds": 14,
+                "visibility": 5290,
+                "wind_speed": 0.31,
+                "wind_deg": 234,
+                "wind_gust": 0.98,
+                "weather": [
+                    {
+                        "id": 801,
+                        "main": "Clouds",
+                        "description": "few clouds",
+                        "icon": "02n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796590800,
+                "temp": 273.52,
+                "feels_like": 273.52,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 269.78,
+                "uvi": 0,
+                "clouds": 22,
+                "visibility": 4258,
+                "wind_speed": 0.41,
+                "wind_deg": 234,
+                "wind_gust": 1.1,
+                "weather": [
+                    {
+                        "id": 801,
+                        "main": "Clouds",
+                        "description": "few clouds",
+                        "icon": "02n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796594400,
+                "temp": 274.27,
+                "feels_like": 274.27,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 269.97,
+                "uvi": 0,
+                "clouds": 50,
+                "visibility": 2713,
+                "wind_speed": 0.33,
+                "wind_deg": 215,
+                "wind_gust": 0.88,
+                "weather": [
+                    {
+                        "id": 802,
+                        "main": "Clouds",
+                        "description": "scattered clouds",
+                        "icon": "03n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796598000,
+                "temp": 274.31,
+                "feels_like": 274.31,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 270.1,
+                "uvi": 0,
+                "clouds": 65,
+                "visibility": 2475,
+                "wind_speed": 0.2,
+                "wind_deg": 198,
+                "wind_gust": 0.75,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796601600,
+                "temp": 273.97,
+                "feels_like": 273.97,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 270.35,
+                "uvi": 0,
+                "clouds": 61,
+                "visibility": 2330,
+                "wind_speed": 0.08,
+                "wind_deg": 187,
+                "wind_gust": 0.78,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796605200,
+                "temp": 272.53,
+                "feels_like": 272.53,
+                "pressure": 1040,
+                "humidity": 99,
+                "dew_point": 270.26,
+                "uvi": 0,
+                "clouds": 66,
+                "visibility": 2259,
+                "wind_speed": 0.06,
+                "wind_deg": 288,
+                "wind_gust": 0.86,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796608800,
+                "temp": 272.51,
+                "feels_like": 272.51,
+                "pressure": 1040,
+                "humidity": 99,
+                "dew_point": 270.28,
+                "uvi": 0,
+                "clouds": 81,
+                "visibility": 2047,
+                "wind_speed": 0.17,
+                "wind_deg": 298,
+                "wind_gust": 0.97,
+                "weather": [
+                    {
+                        "id": 803,
+                        "main": "Clouds",
+                        "description": "broken clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796612400,
+                "temp": 272.43,
+                "feels_like": 272.43,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 270.11,
+                "uvi": 0,
+                "clouds": 91,
+                "visibility": 1420,
+                "wind_speed": 0.4,
+                "wind_deg": 297,
+                "wind_gust": 1.43,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796616000,
+                "temp": 272.49,
+                "feels_like": 272.49,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 269.79,
+                "uvi": 0,
+                "clouds": 94,
+                "visibility": 1304,
+                "wind_speed": 0.44,
+                "wind_deg": 300,
+                "wind_gust": 1.49,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796619600,
+                "temp": 272.41,
+                "feels_like": 272.41,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 269.63,
+                "uvi": 0,
+                "clouds": 97,
+                "visibility": 1002,
+                "wind_speed": 0.48,
+                "wind_deg": 292,
+                "wind_gust": 1.75,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796623200,
+                "temp": 272.28,
+                "feels_like": 272.28,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 269.8,
+                "uvi": 0,
+                "clouds": 98,
+                "visibility": 1054,
+                "wind_speed": 0.74,
+                "wind_deg": 283,
+                "wind_gust": 2.31,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796626800,
+                "temp": 272.21,
+                "feels_like": 272.21,
+                "pressure": 1040,
+                "humidity": 98,
+                "dew_point": 269.7,
+                "uvi": 0,
+                "clouds": 99,
+                "visibility": 1241,
+                "wind_speed": 0.66,
+                "wind_deg": 290,
+                "wind_gust": 2.13,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04n"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796630400,
+                "temp": 272.63,
+                "feels_like": 272.63,
+                "pressure": 1041,
+                "humidity": 97,
+                "dew_point": 269.8,
+                "uvi": 0,
+                "clouds": 98,
+                "visibility": 1507,
+                "wind_speed": 0.81,
+                "wind_deg": 315,
+                "wind_gust": 2.83,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796634000,
+                "temp": 273.39,
+                "feels_like": 273.39,
+                "pressure": 1041,
+                "humidity": 97,
+                "dew_point": 270.06,
+                "uvi": 0.36,
+                "clouds": 99,
+                "visibility": 653,
+                "wind_speed": 1,
+                "wind_deg": 323,
+                "wind_gust": 3.55,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796637600,
+                "temp": 274.02,
+                "feels_like": 272.58,
+                "pressure": 1041,
+                "humidity": 97,
+                "dew_point": 270.58,
+                "uvi": 0.66,
+                "clouds": 98,
+                "wind_speed": 1.38,
+                "wind_deg": 316,
+                "wind_gust": 4.31,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            },
+            {
+                "dt": 1796641200,
+                "temp": 274.45,
+                "feels_like": 273,
+                "pressure": 1040,
+                "humidity": 97,
+                "dew_point": 270.97,
+                "uvi": 0.87,
+                "clouds": 99,
+                "wind_speed": 1.42,
+                "wind_deg": 314,
+                "wind_gust": 4.51,
+                "weather": [
+                    {
+                        "id": 804,
+                        "main": "Clouds",
+                        "description": "overcast clouds",
+                        "icon": "04d"
+                    }
+                ],
+                "pop": 0
+            }
+        ]
+    }
+}
